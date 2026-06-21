@@ -3,6 +3,7 @@
 Welcome to my personal portfolio repository! This portfolio showcases my journey as an aspiring AI Engineer, Prompt Engineer, Python Developer, and Full Stack Developer. It highlights my technical skills, projects in a modern, responsive, and user-friendly interface.
 
 🚀 Live Demo
+
 🔗 Portfolio: https://tamada-gagan-portfolio-717114.netlify.app/
 
 ✨ Features
@@ -32,6 +33,7 @@ This portfolio serves as my professional digital presence, allowing recruiters, 
 * Performance Optimizations
 
 🤝 Connect With Me
+
 GitHub: https://github.com/Gagansai714
 LinkedIn: https://www.linkedin.com/in/tamada-gagan-88464830a/
 Email:tamadagagan@gmail.com
